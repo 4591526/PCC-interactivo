@@ -16,13 +16,13 @@ st.set_page_config(
 st.sidebar.title("Pensamiento Computacional")
 
 with st.sidebar:
-    opciones = option_menu("Temas de clase: ",["Introducción","Mi primer código en Python", 
+    opciones = option_menu("Temas de clase: ",["Entornos de programación","Introducción a Python", 
             "Variables", "Tipos de datos", "Operadores aritméticos", "Cadena de caracteres", "Listas", 
             "Expresiones booleanas", "Declaraciones condicionales", "Bucles", "Diccionarios", "Librerías", "Abrir archivos"] , 
-        icons=['0-circle','1-circle', '2-circle', '3-circle', 'calculator', 'alphabet', 'list', '7-circle', '8-circle', '9-circle', 'braces', 
+        icons=['terminal','1-circle', '2-circle', '3-circle', 'calculator', 'alphabet', 'list', '7-circle', '8-circle', '9-circle', 'braces', 
                'collection', 'file-earmark-arrow-up'], menu_icon="filetype-py", default_index=1)
 
-if opciones == "Introducción":
+if opciones == "Entornos de programación":
     st.markdown(f'<h2 style="font-size: 40px; text-align: center; color: #4E4E8A">¿Qué es programar? 🤔</h2>', unsafe_allow_html=True)
     st.write("""
     Una forma sencilla de entender qué es programar es pensar en una receta de cocina. 
@@ -217,7 +217,7 @@ if opciones == "Introducción":
     # Insertar un video explicativo de los entornos: VSC y Jupyter
         st.video("https://www.youtube.com/watch?v=IVMNhciviwc")
 
-elif opciones == "Mi primer código en Python":
+elif opciones == "Introducción a Python":
     st.markdown(f'<h2 style="font-size: 42px; text-align: center; color: #4E4E8A">Mi primer código en Python</h2>', unsafe_allow_html=True)
     
     st.divider() ## Separador
